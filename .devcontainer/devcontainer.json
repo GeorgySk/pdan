@@ -4,14 +4,19 @@
   "service": "pdan",
   "overrideCommand": true,
   "features": {
-    "ghcr.io/devcontainers/features/common-utils:2": {}
+    "ghcr.io/devcontainers/features/common-utils:2": {},
+    "ghcr.io/devcontainers/features/github-cli:1": {}
   },
   "workspaceFolder": "/opt/pdan",
   "onCreateCommand": "bash /opt/pdan/.devcontainer/setup_user.sh",
   "remoteUser": "vscode",
   "customizations": {
     "vscode": {
-      "extensions": ["charliermarsh.ruff"]
+      "extensions": [
+        "anthropic.claude-code",
+        "charliermarsh.ruff",
+        "ms-python.python"
+      ]
     }
   }
 }
